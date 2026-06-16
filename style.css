@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(214,69,69);
+    padding: 2rem;
+}
+h1{
+    color: white;
+}
+
+.right button{
+    font-size: 1rem;
+    margin-left: 0.8rem;
+    color: white;
+    background-color: rgb(214,69,69);
+    border: none;
+    padding-top: 0.3rem;
+    cursor: pointer;
+}
+
