@@ -1,6 +1,7 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 /* header */
@@ -82,4 +83,39 @@ h1{
     cursor: pointer;
 }
 
+.mover{
+    text-align: center;
+    padding: 1rem;
+}
 
+.mover h2{
+    font-size: 2.1rem;
+    font-weight: bold;
+}
+
+
+/*  movies */
+.movie{
+    display: flex;
+    align-items: flex-start;
+    overflow-x: auto;
+    gap: 16px;
+    padding: 0 20px;
+    justify-content: flex-start;
+}
+
+.images{
+    height: 400px;
+}
+
+.card{
+    /* border: 0.5rem solid rgb(208, 190, 190); */
+    /* background-color: rgb(208, 190, 190); */
+    text-align: center;
+    margin-left: 1rem;
+}
+
+.card h3{
+    margin-top: 0.4rem;
+    font-size: 1.25rem;
+}
