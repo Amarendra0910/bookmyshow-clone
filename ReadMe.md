@@ -13,6 +13,7 @@ A responsive **BookMyShow-inspired landing page** built using **HTML5** and **CS
 * 🎭 Live Events section
 * 🌟 Premieres section
 * 📱 Mobile responsive design
+* 🎨 Modern UI with hover effects
 * 📌 Professional footer
 
 ---
